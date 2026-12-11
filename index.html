@@ -207,21 +207,25 @@ img{max-width:100%;height:auto;display:block}
 </section>
 
 <style>
-.peek{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
-.peek figure{margin:0}
-.peek figure:not(.phone) img{border-radius:12px;box-shadow:0 14px 30px rgba(0,0,0,.35);aspect-ratio:120/213;object-fit:cover;object-position:top;width:100%}
-.peek .phone img{width:100%;height:auto;border-radius:14px;box-shadow:0 14px 30px rgba(0,0,0,.35)}
-.bphone img{border-radius:14px}
-.bphone{margin:18px auto 0;max-width:300px}
-.bphone img{width:100%;box-shadow:0 14px 30px rgba(0,0,0,.35)}
-.bphone figcaption{font-size:13.5px;color:#cfe0d8;text-align:center;margin-top:8px}
+.peek{display:flex;justify-content:center;align-items:flex-start;gap:22px;margin-top:34px}
+.peek figure{margin:0;flex:0 0 auto}
+.peek img,.bphone img{height:var(--shot-h,560px);width:auto;max-width:none;aspect-ratio:auto;object-fit:contain;border-radius:14px;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.bphone{margin:18px auto 0;width:max-content;max-width:100%}
+.bphone figcaption{font-size:13.5px;color:#cfe0d8;text-align:center;margin-top:10px}
 .peek figcaption{margin-top:12px;font-size:14.5px;color:#cfe0d8;text-align:center}
+.peek-hint{display:none;font-size:13px;color:#cfe0d8;text-align:center;margin-top:6px}
+@media(max-width:1100px){:root{--shot-h:440px}}
+@media(max-width:760px){:root{--shot-h:430px}
+ .peek{justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;margin-left:0;margin-right:0;padding:0 0 14px;gap:16px;scrollbar-width:none}
+ .peek::-webkit-scrollbar{display:none}
+ .peek figure{scroll-snap-align:center}
+ .peek-hint{display:block}}
 .fiche-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:34px}
 .fiche-list div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px;font-size:15px}
 .fl-light .fiche-list div{background:#fff;border:1px solid var(--line);color:var(--ink)}
 .fl-light .fiche-list b{color:var(--green)}
 .fiche-list b{display:block;font-family:Poppins;color:var(--gold);margin-bottom:4px}
-@media(max-width:900px){.peek{grid-template-columns:repeat(2,minmax(0,1fr))}.peek .phone{grid-column:1/-1;max-width:300px;margin:0 auto}.fiche-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.fiche-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:420px){.fiche-list{grid-template-columns:1fr}}
 </style>
 <section class="band dark" id="apercu">
@@ -233,6 +237,7 @@ img{max-width:100%;height:auto;display:block}
       <figure><img src="page2.jpg" alt="Sommaire du guide"><figcaption>Le sommaire</figcaption></figure>
       <figure class="phone"><img src="capture-dossier-plans.jpg" alt="Capture du dossier des plans d'affaires"><figcaption>Le dossier des plans d'affaires</figcaption></figure>
     </div>
+    <p class="peek-hint">Faites glisser pour voir les 3 images &rarr;</p>
     
   </div>
 </section>
