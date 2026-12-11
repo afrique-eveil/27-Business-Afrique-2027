@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>27 business à lancer en Afrique en 2027 | AfroHub</title>
-<meta name="claude:search" content="Page de vente AfroHub pour le pack « 27 business à lancer en Afrique en 2027 » : un ebook de 41 pages, 27 plans d'affaires et une formation vidéo sur le poulet de chair. Landing page vert foncé et or avec visuel 3D du pack, aperçus du PDF, bonus, FAQ et bouton de paiement Chariow.">
-<meta name="description" content="27 business à lancer en Afrique en 2027, classés par budget, avec leur plan d'affaires prêt à l'emploi. Formation vidéo poulet de chair offerte. Accès immédiat.">
+<meta name="claude:search" content="Page de vente AfroHub pour le pack « 27 business à lancer en Afrique en 2027 » : un guide de 47 pages avec une méthode de l'idée au lancement, 27 plans d'affaires et une formation vidéo sur le poulet de chair. Landing page vert foncé et or avec visuel 3D du pack, aperçus du PDF, bonus, FAQ et bouton de paiement Chariow.">
+<meta name="description" content="De l'idée au lancement : une méthode en 8 étapes, 27 business classés par budget, leurs plans d'affaires prêts à l'emploi et une formation vidéo poulet de chair. Accès immédiat.">
 <meta name="theme-color" content="#07381F">
 <link rel="icon" type="image/jpeg" href="logo-afrohub.jpg">
 <link rel="apple-touch-icon" href="logo-afrohub.jpg">
@@ -100,17 +100,17 @@ img{max-width:100%;height:auto;display:block}
 <nav class="nav">
   <div class="navin">
     <a class="navlogo" href="#" aria-label="AfroHub — accueil"><img src="logo-afrohub.jpg" alt="AfroHub" width="220" height="220"></a>
-    <div class="links"><a href="#business">Les 27 business</a><a href="#apercu">Aperçu</a><a href="#bonus">Bonus</a><a href="#faq-s">FAQ</a></div>
+    <div class="links"><a href="#methode">La méthode</a><a href="#business">Les 27 business</a><a href="#bonus">Bonus</a><a href="#faq-s">FAQ</a></div>
     <a class="navcta js-buy" href="https://e-mindset.mychariow.shop/prd_mm722bm2/checkout">Obtenir le pack</a>
   </div>
 </nav>
 <header class="hero">
   <div class="wrap">
     <div>
-      <h1><b>27 business</b> à lancer en Afrique en 2027, avec leur plan d'affaires prêt à l'emploi</h1>
-      <p class="sub">Choisissez un business selon votre budget, ouvrez son plan d'affaires et lancez-vous. Un guide de 41 pages, 27 plans d'affaires et une formation vidéo offerte.</p>
+      <h1 id="h1"><b>27 business</b> à lancer en Afrique en 2027, de l'idée au lancement</h1>
+      <p class="sub" id="sub">Une méthode en 8 étapes, 27 business classés par budget, leurs plans d'affaires prêts à l'emploi et une formation vidéo en élevage de poulet de chair. Tout dans un seul pack.</p>
       <a class="cta js-buy" href="https://e-mindset.mychariow.shop/prd_mm722bm2/checkout">Je veux le pack · 4 900 FCFA</a>
-      <div class="badges"><span>Accès immédiat</span><span>Paiement unique</span><span>PDF + vidéos</span><span>Sur téléphone et ordinateur</span></div>
+      <div class="badges"><span>Accès immédiat</span><span>Paiement unique</span><span>Guide + plans + vidéos</span><span>Sur téléphone et ordinateur</span></div>
     </div>
     <div class="pic"><img class="pack" src="pack-3d.jpg" alt="Le pack 27 business à lancer en Afrique en 2027 : boîte, plans d'affaires et formation vidéo" width="1100" height="1100"></div>
   </div>
@@ -134,26 +134,44 @@ img{max-width:100%;height:auto;display:block}
       <div class="pain"><h3>Pas de plan d'affaires</h3><p>La banque, le financeur ou même la famille vous demande un plan, et vous ne savez pas comment l'écrire.</p></div>
       <div class="pain"><h3>Peur de perdre son argent</h3><p>Vous avez vu des proches investir et tout perdre parce qu'ils ne connaissaient pas les pièges du terrain.</p></div>
     </div>
-    <div class="answer">Ce pack règle ces quatre problèmes : pour chaque business, vous avez l'idée, les chiffres, les pièges à éviter et le plan d'affaires qui va avec.</div>
+    <div class="answer">Ce pack règle ces quatre problèmes : une méthode pour passer de l'idée au lancement, 27 business chiffrés, les pièges à éviter et le plan d'affaires de chacun.</div>
   </div>
 </section>
 
 <style>
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
-.step{border-top:4px solid var(--gold);padding-top:18px}
-.step .n{font:800 46px Poppins;color:var(--gold);line-height:1}
-.step h3{font-size:21px;margin:8px 0}
-.step p{color:#cfe0d8;margin:0}
-@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.door{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:24px;display:flex;flex-direction:column}
+.door .q{font:800 13px Poppins;color:var(--gold);margin-bottom:10px}
+.door h3{font-size:21px;margin-bottom:10px}
+.door p{color:#cfe0d8;margin:0 0 14px;font-size:15.5px}
+.door .plus{margin-top:auto;font-size:14px;color:#fff;background:rgba(232,163,23,.16);border-radius:10px;padding:10px 12px}
+.door .plus b{color:var(--gold)}
+@media(max-width:860px){.doors{grid-template-columns:1fr}}
+.msteps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px}
+.ms{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.ms .n{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--green);color:var(--gold);font:800 18px Poppins;margin-bottom:10px}
+.ms h3{font-size:16.5px;color:var(--green);margin-bottom:6px}
+.ms p{margin:0;font-size:14.5px;color:var(--muted)}
+@media(max-width:900px){.msteps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.msteps{grid-template-columns:1fr}}
 </style>
-<section class="band dark">
+<section class="band dark" id="pack">
   <div class="wrap">
-    <h2>Simple : trois étapes pour passer de l'idée à l'action</h2>
-    <div class="steps">
-      <div class="step"><div class="n">1</div><h3>Choisissez selon votre budget</h3><p>Les 27 business sont classés en trois tranches : moins de 1 million, de 1 à 10 millions, plus de 10 millions FCFA.</p></div>
-      <div class="step"><div class="n">2</div><h3>Lisez la fiche du business</h3><p>Investissement, rentabilité, réalités du terrain, et surtout comment démarrer petit pour limiter les risques.</p></div>
-      <div class="step"><div class="n">3</div><h3>Ouvrez son plan d'affaires</h3><p>Chaque fiche renvoie à un plan d'affaires réel, à adapter à votre ville et à présenter à un financeur.</p></div>
+    <h2>Un seul pack, trois façons d'en profiter</h2>
+    <p class="lead">Que vous cherchiez une idée, un plan d'affaires ou une formation en élevage, vous recevez tout, pour le même prix.</p>
+    <div class="doors">
+      <div class="door"><div class="q">« Je ne sais pas quel business lancer »</div><h3>Le guide « De l'idée au lancement »</h3><p>La méthode en 8 étapes et 27 business classés par budget, chacun avec ses chiffres, ses pièges et sa checklist de lancement.</p><div class="plus">Et dans le même pack : <b>les 27 plans d'affaires et la formation vidéo</b></div></div>
+      <div class="door"><div class="q">« J'ai mon idée, il me faut le plan »</div><h3>27 plans d'affaires prêts à l'emploi</h3><p>Des plans réels, réalisés sur le terrain, à adapter à votre ville et à présenter à une banque ou à un financeur.</p><div class="plus">Et dans le même pack : <b>le guide pour les adapter et la formation vidéo</b></div></div>
+      <div class="door"><div class="q">« Je veux me lancer dans l'élevage »</div><h3>Formation vidéo poulet de chair</h3><p>11 modules, du bâtiment à l'abattage, avec le plan d'affaires et la fiche chiffrée du poulet de chair.</p><div class="plus">Et dans le même pack : <b>26 autres business et leurs plans d'affaires</b></div></div>
     </div>
+  </div>
+</section>
+
+<section class="band" id="methode">
+  <div class="wrap">
+    <h2>La méthode : de l'idée au lancement en 8 étapes</h2>
+    <p class="lead">Le cœur du guide. Chaque étape se termine par une liste d'actions à cocher, et chaque fiche business l'applique avec sa propre checklist.</p>
+    <div class="msteps" id="msteps"></div>
   </div>
 </section>
 
@@ -184,7 +202,7 @@ img{max-width:100%;height:auto;display:block}
 .peek figure{margin:0}
 .peek img{border-radius:12px;box-shadow:0 14px 30px rgba(0,0,0,.35);aspect-ratio:210/297;object-fit:cover;width:100%}
 .peek figcaption{margin-top:12px;font-size:14.5px;color:#cfe0d8;text-align:center}
-.fiche-list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:34px}
+.fiche-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:34px}
 .fiche-list div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px;font-size:15px}
 .fiche-list b{display:block;font-family:Poppins;color:var(--gold);margin-bottom:4px}
 @media(max-width:900px){.peek{grid-template-columns:repeat(2,minmax(0,1fr))}.fiche-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -193,12 +211,13 @@ img{max-width:100%;height:auto;display:block}
 <section class="band dark" id="apercu">
   <div class="wrap">
     <h2>Un aperçu de ce que vous allez recevoir</h2>
-    <p class="lead">Un guide clair et coloré, une fiche par page, pensé pour être lu sur téléphone comme sur ordinateur.</p>
+    <p class="lead">Un guide de 47 pages, clair et coloré, pensé pour être lu sur téléphone comme sur ordinateur.</p>
     <div class="peek">
       <figure><img src="page1.jpg" alt="Couverture du guide"><figcaption>La couverture</figcaption></figure>
-      <figure><img src="page5.jpg" alt="Tableau récapitulatif des 27 business"><figcaption>Le tableau des 27 business par budget</figcaption></figure>
-      <figure><img src="page16.jpg" alt="Exemple de fiche : poulet de chair"><figcaption>Exemple de fiche : poulet de chair</figcaption></figure>
-      <figure><img src="page40.jpg" alt="Page des bonus"><figcaption>Vos bonus</figcaption></figure>
+      <figure><img src="page6.jpg" alt="La méthode en 8 étapes"><figcaption>La méthode en 8 étapes</figcaption></figure>
+      <figure><img src="page11.jpg" alt="Tableau récapitulatif des 27 business"><figcaption>Les 27 business par budget</figcaption></figure>
+      <figure><img src="page22.jpg" alt="Exemple de fiche : poulet de chair"><figcaption>Exemple de fiche : poulet de chair</figcaption></figure>
+      
     </div>
     <h3 style="font-size:22px;margin-top:56px">Ce que contient chaque fiche</h3>
     <div class="fiche-list">
@@ -207,6 +226,7 @@ img{max-width:100%;height:auto;display:block}
       <div><b>Les chiffres du plan</b>Investissement, charges, chiffre d'affaires, bénéfice.</div>
       <div><b>Les réalités du terrain</b>Les pièges que personne ne vous dit.</div>
       <div><b>Démarrer petit</b>Comment tester avec un budget réduit.</div>
+      <div><b>Checklist de lancement</b>Les actions concrètes pour ce business.</div>
     </div>
   </div>
 </section>
@@ -241,10 +261,10 @@ img{max-width:100%;height:auto;display:block}
       </div>
       <div class="bcard">
         <ul class="blist">
-          <li><b>Manuels techniques</b> : deux guides pratiques de production, étape par étape</li>
-          <li><b>Devis chiffrés</b> : le détail des coûts, poste par poste, pour démarrer</li>
-          <li><b>Plans d'affaires complémentaires</b> : une deuxième version, réalisée dans un autre pays ou à une autre échelle, pour 8 des business du pack</li>
-          <li><b>Plan officiel d'investissement d'une filière agricole 2024-2028</b> : pour repérer les opportunités du secteur</li>
+          <li><b>Manuels techniques</b> : pisciculture hors sol, production de l'igname</li>
+          <li><b>Devis chiffrés</b> : 1 hectare de manioc, production de 1 000 tilapias</li>
+          <li><b>Plans d'affaires complémentaires</b> : une deuxième version pour les lapins, le lavage auto, les pintades, la poissonnerie, l'école, les moutons, la location de voitures et l'ananas</li>
+          <li><b>Plan de la filière ananas 2024-2028</b> : pour repérer les opportunités du secteur</li>
           <li><b>Dossier apiculture</b> : pour découvrir l'élevage d'abeilles et la production de miel</li>
           <li><b>Partie « Autres business »</b> : plus de 30 idées pour se lancer en ligne ou avec très peu de moyens</li>
         </ul>
@@ -299,7 +319,7 @@ img{max-width:100%;height:auto;display:block}
   <div class="offer">
     <h2>Tout le pack, en un seul paiement</h2>
     <ul class="olist">
-      <li><span>Guide « 27 business à lancer en Afrique en 2027 » (41 pages)</span><span>Inclus</span></li>
+      <li><span>Guide « De l'idée au lancement » : méthode en 8 étapes + 27 fiches business (47 pages)</span><span>Inclus</span></li>
       <li><span>27 plans d'affaires prêts à adapter</span><span>Inclus</span></li>
       <li><span>Formation vidéo poulet de chair (11 modules)</span><span>Offerte</span></li>
       <li><span>Manuels techniques et devis chiffrés</span><span>Offerts</span></li>
@@ -350,16 +370,22 @@ footer .cta{margin:18px 0 24px}
 <script>
 {
 const tiers=[
- {img:'agri.jpg',amt:'Moins de 1 million FCFA',t:'Démarrer petit, apprendre vite',l:['Culture de piment','Pisciculture'],n:4},
- {img:'elevage.jpg',amt:'De 1 à 10 millions FCFA',t:'Des business qui font vivre une famille',l:['Point mobile money','Banane plantain'],n:9},
- {img:'grand.jpg',amt:'Plus de 10 millions FCFA',t:'Voir grand, avec méthode',l:['Moutons','Quincaillerie'],n:14}
+ {img:'agri.jpg',amt:'Moins de 1 million FCFA',t:'Démarrer petit, apprendre vite',l:['Culture de piment','Pisciculture','Élevage de lapins','Culture d\'igname'],n:4},
+ {img:'elevage.jpg',amt:'De 1 à 10 millions FCFA',t:'Des business qui font vivre une famille',l:['Point mobile money','Banane plantain','Élevage d\'agoutis','Lavage auto','Poulet de chair','Pintades','Poissonnerie','École maternelle et primaire','Escargots'],n:9},
+ {img:'grand.jpg',amt:'Plus de 10 millions FCFA',t:'Voir grand, avec méthode',l:['Moutons','Quincaillerie','Pressing','Maïs','Location de voitures','Restaurant rapide','Boulangerie','Transformation du manioc','Ananas','Riz','Imprimerie numérique','Couvoir','Poules pondeuses','Tomate séchée'],n:14}
 ];
-const SHOW=2, filler=['Business mystère','Idée rentable','Activité porteuse','Business local','Projet terrain','Idée 2027'];
-document.getElementById('tiers').innerHTML=tiers.map(x=>{const rest=x.n-SHOW;return `<div class="tier"><img src="${x.img}" alt=""><div class="in"><span class="amt">${x.amt}</span><h3>${x.t} · ${x.n} business</h3><div class="chips">${x.l.slice(0,SHOW).map(n=>`<span>${n}</span>`).join('')}${filler.slice(0,Math.min(rest,4)).map(n=>`<span class="blur" aria-hidden="true">${n}</span>`).join('')}</div><div class="more">+ ${rest} autres business dévoilés dans le guide</div></div></div>`}).join('');
+document.getElementById('tiers').innerHTML=tiers.map(x=>`<div class="tier"><img src="${x.img}" alt=""><div class="in"><span class="amt">${x.amt}</span><h3>${x.t} · ${x.n} business</h3><div class="chips">${x.l.map(n=>`<span>${n}</span>`).join('')}</div></div></div>`).join('');
+const steps=[['Choisir la bonne idée','Selon votre budget, vos compétences et votre marché local.'],['Vérifier sur le terrain','Clients, concurrents et prix, avant de dépenser un franc.'],['Chiffrer son projet','Investissement, charges, marge et seuil de rentabilité.'],['Adapter le plan d\'affaires','Votre taille de projet, vos prix, vos informations.'],['Trouver le financement','Épargne, tontine, microfinance, programmes d\'appui, diaspora.'],['Formaliser son activité','Le bon statut et les démarches de base.'],['Lancer petit','Et trouver ses vingt premiers clients.'],['Gérer et grandir','Tenir sa caisse, réinvestir, passer à l\'échelle.']];
+document.getElementById('msteps').innerHTML=steps.map((x,i)=>`<div class="ms"><span class="n">${i+1}</span><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join('');
+const ANG={elevage:['Lancez votre <b>élevage de poulets de chair</b> : formation vidéo et plan d\'affaires inclus','11 modules vidéo, du bâtiment à l\'abattage, le plan d\'affaires et la fiche chiffrée du poulet de chair. Et dans le même pack : 26 autres business, leurs plans d\'affaires et la méthode de l\'idée au lancement.'],
+ plans:['<b>27 plans d\'affaires</b> prêts à l\'emploi pour lancer votre business en Afrique','Des plans réels, réalisés sur le terrain, à adapter à votre ville et à présenter à un financeur. Et dans le même pack : la méthode pour les adapter et une formation vidéo en élevage de poulet de chair.'],
+ idee:['Quel business lancer en 2027 ? <b>27 idées chiffrées</b>, de l\'idée au lancement','Une méthode en 8 étapes et 27 business classés par budget, chacun avec ses chiffres et sa checklist. Et dans le même pack : les 27 plans d\'affaires et une formation vidéo en élevage.']};
+try{const a=new URLSearchParams(location.search).get('angle');if(a&&ANG[a]){document.getElementById('h1').innerHTML=ANG[a][0];document.getElementById('sub').textContent=ANG[a][1];}}catch(e){}
 
 const faq=[
- ['Qu\'est-ce que je reçois exactement ?','Le guide PDF « 27 business à lancer en Afrique en 2027 » (41 pages), les 27 plans d\'affaires correspondants, la formation vidéo sur l\'élevage de poulet de chair (11 modules) et tous les bonus : manuels, devis, plans complémentaires et dossier apiculture.'],
+ ['Qu\'est-ce que je reçois exactement ?','Le guide PDF « 27 business à lancer en Afrique en 2027 : de l\'idée au lancement » (47 pages, méthode en 8 étapes et 27 fiches), les 27 plans d\'affaires correspondants, la formation vidéo sur l\'élevage de poulet de chair (11 modules) et tous les bonus : manuels, devis, plans complémentaires et dossier apiculture.'],
  ['Comment j\'accède au pack après le paiement ?','Le paiement se fait sur Chariow. Dès qu\'il est validé, vous recevez l\'accès à vos fichiers et pouvez les télécharger immédiatement.'],
+ ['Puis-je acheter seulement les plans d\'affaires ou seulement la formation ?','Tout est inclus dans un seul pack à 4 900 FCFA : le guide, les 27 plans d\'affaires, la formation vidéo et les bonus. Vous recevez l\'ensemble, même si une seule partie vous intéresse au départ.'],
  ['Est-ce un abonnement ?','Non. Vous payez une seule fois 4 900 FCFA et les fichiers sont à vous.'],
  ['Je peux le lire sur mon téléphone ?','Oui. Le guide est un PDF lisible sur téléphone, tablette et ordinateur, et les vidéos se regardent sur tous les appareils.'],
  ['Les plans d\'affaires sont-ils adaptés à mon pays ?','Les plans ont été réalisés dans plusieurs pays d\'Afrique francophone. Ils vous donnent la structure et l\'ordre de grandeur des chiffres : le guide vous explique comment les adapter aux prix de votre ville.'],
