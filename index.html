@@ -167,7 +167,7 @@ img{max-width:100%;height:auto;display:block}
   </div>
 </section>
 
-<section class="band" id="methode">
+<section class="band" id="methode" style="background:#fff">
   <div class="wrap">
     <h2>La méthode : de l'idée au lancement en 8 étapes</h2>
     <p class="lead">Le cœur du guide. Chaque étape se termine par une liste d'actions à cocher, et chaque fiche business l'applique avec sa propre checklist.</p>
@@ -194,6 +194,15 @@ img{max-width:100%;height:auto;display:block}
     <h2>Les 27 business du pack</h2>
     <p class="lead">Élevage, agriculture, commerce et services, avec des plans d'affaires réalisés sur le terrain en Côte d'Ivoire, au Bénin, au Togo, au Burkina Faso, au Cameroun, au Sénégal, en Guinée, au Gabon et au Maroc.</p>
     <div class="tiers" id="tiers"></div>
+    <div class="fl-light"><h3 style="font-size:22px;margin-top:48px;color:var(--green)">Ce que contient chaque fiche</h3>
+    <div class="fiche-list">
+      <div><b>Le business en bref</b>Ce que vous vendez et à qui.</div>
+      <div><b>Pourquoi en 2027</b>Les raisons pour lesquelles la demande est là.</div>
+      <div><b>Les chiffres du plan</b>Investissement, charges, chiffre d'affaires, bénéfice.</div>
+      <div><b>Les réalités du terrain</b>Les pièges que personne ne vous dit.</div>
+      <div><b>Démarrer petit</b>Comment tester avec un budget réduit.</div>
+      <div><b>Checklist de lancement</b>Les actions concrètes pour ce business.</div>
+    </div></div>
   </div>
 </section>
 
@@ -201,15 +210,18 @@ img{max-width:100%;height:auto;display:block}
 .peek{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
 .peek figure{margin:0}
 .peek img{border-radius:12px;box-shadow:0 14px 30px rgba(0,0,0,.35);aspect-ratio:120/213;object-fit:cover;object-position:top;width:100%}
-.phone img,.bphone img{border:7px solid #111;border-radius:22px;background:#111}
+.peek .phone img{aspect-ratio:auto;object-fit:contain;border-radius:14px}
+.bphone img{border-radius:14px}
 .bphone{margin:18px auto 0;max-width:300px}
 .bphone img{width:100%;box-shadow:0 14px 30px rgba(0,0,0,.35)}
 .bphone figcaption{font-size:13.5px;color:#cfe0d8;text-align:center;margin-top:8px}
 .peek figcaption{margin-top:12px;font-size:14.5px;color:#cfe0d8;text-align:center}
 .fiche-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:34px}
 .fiche-list div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px;font-size:15px}
+.fl-light .fiche-list div{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.fl-light .fiche-list b{color:var(--green)}
 .fiche-list b{display:block;font-family:Poppins;color:var(--gold);margin-bottom:4px}
-@media(max-width:900px){.peek{grid-template-columns:repeat(2,minmax(0,1fr))}.peek .phone{grid-column:1/-1;max-width:320px;margin:0 auto}.fiche-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.peek{grid-template-columns:repeat(2,minmax(0,1fr))}.peek .phone{grid-column:1/-1;max-width:300px;margin:0 auto}.fiche-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:420px){.fiche-list{grid-template-columns:1fr}}
 </style>
 <section class="band dark" id="apercu">
@@ -219,17 +231,9 @@ img{max-width:100%;height:auto;display:block}
     <div class="peek">
       <figure><img src="page1.jpg" alt="Couverture du guide"><figcaption>La couverture du guide</figcaption></figure>
       <figure><img src="page2.jpg" alt="Sommaire du guide"><figcaption>Le sommaire</figcaption></figure>
-      <figure class="phone"><img src="preuve-plans.jpg" alt="Capture du dossier des plans d'affaires"><figcaption>Le dossier des plans d'affaires (extrait)</figcaption></figure>
+      <figure class="phone"><img src="preuve-plans.jpg" alt="Capture du dossier des plans d'affaires"><figcaption>Le dossier des plans d'affaires</figcaption></figure>
     </div>
-    <h3 style="font-size:22px;margin-top:56px">Ce que contient chaque fiche</h3>
-    <div class="fiche-list">
-      <div><b>Le business en bref</b>Ce que vous vendez et à qui.</div>
-      <div><b>Pourquoi en 2027</b>Les raisons pour lesquelles la demande est là.</div>
-      <div><b>Les chiffres du plan</b>Investissement, charges, chiffre d'affaires, bénéfice.</div>
-      <div><b>Les réalités du terrain</b>Les pièges que personne ne vous dit.</div>
-      <div><b>Démarrer petit</b>Comment tester avec un budget réduit.</div>
-      <div><b>Checklist de lancement</b>Les actions concrètes pour ce business.</div>
-    </div>
+    
   </div>
 </section>
 
@@ -256,10 +260,7 @@ img{max-width:100%;height:auto;display:block}
       <div class="bcard main">
         <span class="tag">Bonus n° 1</span>
         <h3>Formation vidéo : l'élevage de poulet de chair</h3>
-        <p style="color:#d9e8e1">11 modules vidéo pour réussir vos premières bandes, à suivre dans l'ordre :</p>
-        <ol class="mods">
-          <li>Les principes fondamentaux de l'élevage</li><li>Les caractéristiques du poulet de chair</li><li>Les bâtiments d'élevage</li><li>Le matériel</li><li>Le nettoyage et la désinfection</li><li>Le démarrage des poussins</li><li>L'alimentation</li><li>Les principales maladies</li><li>La prophylaxie</li><li>Le suivi des performances</li><li>L'abattage et la conservation</li>
-        </ol>
+        <p style="color:#d9e8e1">11 modules vidéo pour réussir vos premières bandes, du bâtiment d'élevage jusqu'à l'abattage et la conservation. Voici le dossier tel que vous le recevez :</p>
         <figure class="bphone"><img src="preuve-formation.jpg" alt="Capture du dossier de la formation vidéo"><figcaption>Le dossier de la formation : les 11 vidéos</figcaption></figure>
       </div>
       <div class="bcard">
@@ -297,7 +298,7 @@ img{max-width:100%;height:auto;display:block}
         <li>Vous accompagnez des jeunes ou des femmes vers l'entrepreneuriat</li>
       </ul>
     </div>
-    <img src="grand.jpg" alt="Deux entrepreneurs dans leur boulangerie">
+    <img src="online.jpg" alt="Entrepreneur qui prépare son projet sur ordinateur">
   </div>
 </section>
 
